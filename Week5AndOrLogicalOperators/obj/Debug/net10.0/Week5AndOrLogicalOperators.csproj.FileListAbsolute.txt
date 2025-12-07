@@ -1,0 +1,14 @@
+C:\Users\Arina Keningi\source\repos\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\bin\Debug\net10.0\Week5AndOrLogicalOperators.exe
+C:\Users\Arina Keningi\source\repos\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\bin\Debug\net10.0\Week5AndOrLogicalOperators.deps.json
+C:\Users\Arina Keningi\source\repos\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\bin\Debug\net10.0\Week5AndOrLogicalOperators.runtimeconfig.json
+C:\Users\Arina Keningi\source\repos\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\bin\Debug\net10.0\Week5AndOrLogicalOperators.dll
+C:\Users\Arina Keningi\source\repos\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\bin\Debug\net10.0\Week5AndOrLogicalOperators.pdb
+C:\Users\Arina Keningi\source\repos\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\obj\Debug\net10.0\Week5AndOrLogicalOperators.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Arina Keningi\source\repos\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\obj\Debug\net10.0\Week5AndOrLogicalOperators.AssemblyInfoInputs.cache
+C:\Users\Arina Keningi\source\repos\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\obj\Debug\net10.0\Week5AndOrLogicalOperators.AssemblyInfo.cs
+C:\Users\Arina Keningi\source\repos\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\obj\Debug\net10.0\Week5AndOrLogicalOperators.csproj.CoreCompileInputs.cache
+C:\Users\Arina Keningi\source\repos\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\obj\Debug\net10.0\Week5AndOrLogicalOperators.dll
+C:\Users\Arina Keningi\source\repos\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\obj\Debug\net10.0\refint\Week5AndOrLogicalOperators.dll
+C:\Users\Arina Keningi\source\repos\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\obj\Debug\net10.0\Week5AndOrLogicalOperators.pdb
+C:\Users\Arina Keningi\source\repos\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\obj\Debug\net10.0\Week5AndOrLogicalOperators.genruntimeconfig.cache
+C:\Users\Arina Keningi\source\repos\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\obj\Debug\net10.0\ref\Week5AndOrLogicalOperators.dll
